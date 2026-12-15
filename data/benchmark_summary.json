@@ -1,0 +1,1914 @@
+{
+  "model": "jev-1.14.0",
+  "solution": {
+    "solution_id": "05",
+    "slug": "set_of_mark_grid_choice",
+    "name": "Set-of-Mark Grid Choice Heatmap",
+    "tagline": "One 49-way Choice over an overlaid A1..F8 coordinate grid produces a spatial heatmap in 1 call.",
+    "primitives": [
+      "Choice",
+      "Noul",
+      "Box"
+    ],
+    "creativity_axes": {
+      "algorithmic_novelty": 9.0,
+      "jev_primitive_synergy": 9.5,
+      "calibration_exploitation": 9.0,
+      "code_jev_division": 9.0
+    },
+    "creativity_score": 91.25,
+    "creativity_rationale": "Harnesses Jev's 255-option Choice probability distribution as a dense 2D spatial heatmap via Set-of-Mark visual prompting in a single call.",
+    "summary": {
+      "macro_f1": 0.9167,
+      "macro_precision": 0.8958,
+      "macro_recall": 0.9583,
+      "mean_iou": 0.6926,
+      "hard_f1": 0.8889,
+      "hard_iou": 0.6466,
+      "negative_control_pass": true,
+      "total_calls": 19,
+      "mean_calls_per_scene": 2.38,
+      "total_live_calls": 11,
+      "total_input_tokens": 76344,
+      "mean_tokens_per_scene": 9543.0,
+      "total_cost_usd": 0.003206,
+      "mean_api_latency_s": 0.454,
+      "mean_wall_seconds": 0.275,
+      "recorded_dates": [
+        "2026-12-15"
+      ],
+      "efficiency_score": 71.02,
+      "overall_score": 83.54,
+      "rank_overall": 1,
+      "rank_creativity": 3,
+      "rank_accuracy": 1
+    },
+    "scenes": [
+      {
+        "scene_id": "01_clean_dashboard",
+        "scene_title": "Clean Dashboard (Baseline)",
+        "difficulty": "easy",
+        "metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 0.6613,
+          "matched_ious": [
+            0.6613
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 6937,
+          "output_tokens": 461,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.444,
+          "wall_seconds": 0.3341,
+          "estimated_cost_usd": 0.000291,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.6925,
+              "top": 0.252833,
+              "right": 0.7745,
+              "bottom": 0.3895
+            },
+            "score": 0.89,
+            "noul": 0.89,
+            "box_confidence": 0.85,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.679167,
+            "top": 0.238889,
+            "right": 0.789167,
+            "bottom": 0.385556
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "C7",
+          "choice_confidence": 0.48,
+          "noul_full": 0.87,
+          "top5_cells": [
+            [
+              "C7",
+              0.49
+            ],
+            [
+              "B7",
+              0.2
+            ],
+            [
+              "C6",
+              0.1
+            ],
+            [
+              "A6",
+              0.08
+            ],
+            [
+              "B6",
+              0.06
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.08,
+              0.01,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06,
+              0.2,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1,
+              0.49,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "C7",
+            "confidence": 0.48,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.0,
+              "A4": 0.0,
+              "A5": 0.0,
+              "A6": 0.08,
+              "A7": 0.01,
+              "A8": 0.0,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.0,
+              "B4": 0.0,
+              "B5": 0.0,
+              "B6": 0.06,
+              "B7": 0.2,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.0,
+              "C5": 0.0,
+              "C6": 0.1,
+              "C7": 0.49,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.0,
+              "D5": 0.0,
+              "D6": 0.0,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.0,
+              "F4": 0.0,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.06
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.87,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.89
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.37,
+              "bottom": 0.57,
+              "left": 0.4,
+              "right": 0.56
+            },
+            "confidence": 0.85
+          }
+        }
+      },
+      {
+        "scene_id": "02_tiny_waldo_collage",
+        "scene_title": "Tiny Waldo Collage (2800x2000)",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 2,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "mean_iou": 0.7075,
+          "matched_ious": [
+            0.7075
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 3,
+          "cache_hits": 1,
+          "live_calls": 2,
+          "input_tokens": 13005,
+          "output_tokens": 497,
+          "image_copies": 9,
+          "distinct_images": 9,
+          "api_latency_seconds": 0.645,
+          "wall_seconds": 0.4594,
+          "estimated_cost_usd": 0.000546,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.833375,
+              "top": 0.80354,
+              "right": 0.8605,
+              "bottom": 0.83973
+            },
+            "score": 0.9,
+            "noul": 0.9,
+            "box_confidence": 0.76,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          },
+          {
+            "box": {
+              "left": 0.77525,
+              "top": 0.59806,
+              "right": 0.79075,
+              "bottom": 0.6301
+            },
+            "score": 0.78,
+            "noul": 0.78,
+            "box_confidence": 0.09,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.836429,
+            "top": 0.806,
+            "right": 0.862857,
+            "bottom": 0.843
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "F7",
+          "choice_confidence": 0.24,
+          "noul_full": 0.83,
+          "top5_cells": [
+            [
+              "F7",
+              0.26
+            ],
+            [
+              "E8",
+              0.21
+            ],
+            [
+              "C7",
+              0.09
+            ],
+            [
+              "E7",
+              0.06
+            ],
+            [
+              "A4",
+              0.03
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.03,
+              0.01,
+              0.01,
+              0.01,
+              0.01
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.02,
+              0.02,
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.01,
+              0.01,
+              0.09,
+              0.0
+            ],
+            [
+              0.01,
+              0.01,
+              0.0,
+              0.01,
+              0.01,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.06,
+              0.21
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.01,
+              0.0,
+              0.01,
+              0.26,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "F7",
+            "confidence": 0.24,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.01,
+              "A4": 0.03,
+              "A5": 0.01,
+              "A6": 0.01,
+              "A7": 0.01,
+              "A8": 0.01,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.01,
+              "B4": 0.02,
+              "B5": 0.02,
+              "B6": 0.01,
+              "B7": 0.0,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.01,
+              "C5": 0.01,
+              "C6": 0.01,
+              "C7": 0.09,
+              "C8": 0.0,
+              "D1": 0.01,
+              "D2": 0.01,
+              "D3": 0.0,
+              "D4": 0.01,
+              "D5": 0.01,
+              "D6": 0.0,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.01,
+              "E7": 0.06,
+              "E8": 0.21,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.01,
+              "F4": 0.01,
+              "F5": 0.0,
+              "F6": 0.01,
+              "F7": 0.26,
+              "F8": 0.0,
+              "NONE": 0.13
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.83,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.9
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.62,
+              "bottom": 0.69,
+              "left": 0.57,
+              "right": 0.64
+            },
+            "confidence": 0.76
+          }
+        }
+      },
+      {
+        "scene_id": "03_quadrant_straddle",
+        "scene_title": "Center Quadrant Straddle",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 0.6879,
+          "matched_ious": [
+            0.6879
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 9077,
+          "output_tokens": 461,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.4478,
+          "wall_seconds": 0.2583,
+          "estimated_cost_usd": 0.000381,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.48425,
+              "top": 0.476667,
+              "right": 0.521,
+              "bottom": 0.514
+            },
+            "score": 0.91,
+            "noul": 0.91,
+            "box_confidence": 0.89,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.482083,
+            "top": 0.476111,
+            "right": 0.517917,
+            "bottom": 0.523889
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "D5",
+          "choice_confidence": 0.54,
+          "noul_full": 0.86,
+          "top5_cells": [
+            [
+              "D5",
+              0.55
+            ],
+            [
+              "D4",
+              0.11
+            ],
+            [
+              "D6",
+              0.01
+            ],
+            [
+              "F5",
+              0.01
+            ],
+            [
+              "A1",
+              0.0
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.11,
+              0.55,
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "D5",
+            "confidence": 0.54,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.0,
+              "A4": 0.0,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.0,
+              "A8": 0.0,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.0,
+              "B4": 0.0,
+              "B5": 0.0,
+              "B6": 0.0,
+              "B7": 0.0,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.0,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.0,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.11,
+              "D5": 0.55,
+              "D6": 0.01,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.0,
+              "F4": 0.0,
+              "F5": 0.01,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.32
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.86,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.91
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.3,
+              "bottom": 0.37,
+              "left": 0.47,
+              "right": 0.54
+            },
+            "confidence": 0.89
+          }
+        }
+      },
+      {
+        "scene_id": "04_dark_rotated_monochrome",
+        "scene_title": "Dark-Mode Rotated Monochrome",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 0.8538,
+          "matched_ious": [
+            0.8538
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 8567,
+          "output_tokens": 461,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.2963,
+          "wall_seconds": 0.1488,
+          "estimated_cost_usd": 0.00036,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.189625,
+              "top": 0.705025,
+              "right": 0.261375,
+              "bottom": 0.767125
+            },
+            "score": 0.91,
+            "noul": 0.91,
+            "box_confidence": 0.64,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.19625,
+            "top": 0.703333,
+            "right": 0.26125,
+            "bottom": 0.765
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "E2",
+          "choice_confidence": 0.32,
+          "noul_full": 0.6,
+          "top5_cells": [
+            [
+              "E2",
+              0.33
+            ],
+            [
+              "E3",
+              0.32
+            ],
+            [
+              "A4",
+              0.02
+            ],
+            [
+              "B3",
+              0.02
+            ],
+            [
+              "F4",
+              0.02
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.02,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.02,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.01,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.01,
+              0.33,
+              0.32,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.01,
+              0.01,
+              0.02,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "E2",
+            "confidence": 0.32,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.0,
+              "A4": 0.02,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.0,
+              "A8": 0.0,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.02,
+              "B4": 0.01,
+              "B5": 0.01,
+              "B6": 0.01,
+              "B7": 0.01,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.01,
+              "C4": 0.01,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.0,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.0,
+              "D5": 0.01,
+              "D6": 0.0,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.01,
+              "E2": 0.33,
+              "E3": 0.32,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.01,
+              "F3": 0.01,
+              "F4": 0.02,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.19
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.6,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.91
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.43,
+              "bottom": 0.55,
+              "left": 0.37,
+              "right": 0.51
+            },
+            "confidence": 0.64
+          }
+        }
+      },
+      {
+        "scene_id": "05_geometric_distractors",
+        "scene_title": "Geometric Distractors Audit",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 0.5784,
+          "matched_ious": [
+            0.5784
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 8335,
+          "output_tokens": 461,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.3189,
+          "wall_seconds": 0.179,
+          "estimated_cost_usd": 0.00035,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.603978,
+              "top": 0.535333,
+              "right": 0.677556,
+              "bottom": 0.663333
+            },
+            "score": 0.73,
+            "noul": 0.73,
+            "box_confidence": 0.8,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.617778,
+            "top": 0.541667,
+            "right": 0.68,
+            "bottom": 0.635
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "D6",
+          "choice_confidence": 0.83,
+          "noul_full": 0.77,
+          "top5_cells": [
+            [
+              "D6",
+              0.83
+            ],
+            [
+              "D5",
+              0.06
+            ],
+            [
+              "E6",
+              0.01
+            ],
+            [
+              "A1",
+              0.0
+            ],
+            [
+              "A2",
+              0.0
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.06,
+              0.83,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "D6",
+            "confidence": 0.83,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.0,
+              "A4": 0.0,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.0,
+              "A8": 0.0,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.0,
+              "B4": 0.0,
+              "B5": 0.0,
+              "B6": 0.0,
+              "B7": 0.0,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.0,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.0,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.0,
+              "D5": 0.06,
+              "D6": 0.83,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.01,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.0,
+              "F4": 0.0,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.1
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.77,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.73
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.41,
+              "bottom": 0.65,
+              "left": 0.46,
+              "right": 0.6
+            },
+            "confidence": 0.8
+          }
+        }
+      },
+      {
+        "scene_id": "06_multi_instance_wall",
+        "scene_title": "Multi-Instance Sponsor Wall (3 Logos)",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "gt_count": 3,
+          "pred_count": 3,
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1": 0.6667,
+          "mean_iou": 0.4897,
+          "matched_ious": [
+            0.607,
+            0.7171
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 4,
+          "cache_hits": 1,
+          "live_calls": 3,
+          "input_tokens": 14353,
+          "output_tokens": 533,
+          "image_copies": 12,
+          "distinct_images": 12,
+          "api_latency_seconds": 0.5895,
+          "wall_seconds": 0.4526,
+          "estimated_cost_usd": 0.000603,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.385441,
+              "top": 0.8355,
+              "right": 0.429491,
+              "bottom": 0.8915
+            },
+            "score": 0.9,
+            "noul": 0.9,
+            "box_confidence": 0.81,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          },
+          {
+            "box": {
+              "left": 0.2244,
+              "top": 0.113667,
+              "right": 0.288473,
+              "bottom": 0.211833
+            },
+            "score": 0.88,
+            "noul": 0.88,
+            "box_confidence": 0.71,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          },
+          {
+            "box": {
+              "left": 0.670432,
+              "top": 0.471333,
+              "right": 0.798382,
+              "bottom": 0.578
+            },
+            "score": 0.78,
+            "noul": 0.78,
+            "box_confidence": 0.76,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.229091,
+            "top": 0.114667,
+            "right": 0.284545,
+            "bottom": 0.196
+          },
+          {
+            "left": 0.718636,
+            "top": 0.476667,
+            "right": 0.749545,
+            "bottom": 0.540667
+          },
+          {
+            "left": 0.398182,
+            "top": 0.836,
+            "right": 0.433636,
+            "bottom": 0.888
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "B3",
+          "choice_confidence": 0.44,
+          "noul_full": 0.95,
+          "top5_cells": [
+            [
+              "B3",
+              0.45
+            ],
+            [
+              "D7",
+              0.29
+            ],
+            [
+              "F4",
+              0.11
+            ],
+            [
+              "A3",
+              0.06
+            ],
+            [
+              "A7",
+              0.04
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.06,
+              0.0,
+              0.0,
+              0.0,
+              0.04,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.45,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.29,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.11,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "B3",
+            "confidence": 0.44,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.06,
+              "A4": 0.0,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.04,
+              "A8": 0.0,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.45,
+              "B4": 0.0,
+              "B5": 0.0,
+              "B6": 0.0,
+              "B7": 0.0,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.0,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.0,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.0,
+              "D5": 0.0,
+              "D6": 0.0,
+              "D7": 0.29,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.0,
+              "F4": 0.11,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.05
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.95,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.88
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.22,
+              "bottom": 0.41,
+              "left": 0.28,
+              "right": 0.44
+            },
+            "confidence": 0.71
+          }
+        }
+      },
+      {
+        "scene_id": "07_faded_occluded_scan",
+        "scene_title": "Faded & Partially Occluded Scan",
+        "difficulty": "hard",
+        "metrics": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 1,
+          "pred_count": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 0.5625,
+          "matched_ious": [
+            0.5625
+          ],
+          "negative_pass": null
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 8245,
+          "output_tokens": 461,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.5514,
+          "wall_seconds": 0.2223,
+          "estimated_cost_usd": 0.000346,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [
+          {
+            "box": {
+              "left": 0.755875,
+              "top": 0.186,
+              "right": 0.814,
+              "bottom": 0.2635
+            },
+            "score": 0.88,
+            "noul": 0.88,
+            "box_confidence": 0.86,
+            "label": "typesafe_logo",
+            "metadata": {
+              "cluster_size": 1
+            }
+          }
+        ],
+        "gt_boxes": [
+          {
+            "left": 0.74375,
+            "top": 0.175,
+            "right": 0.82125,
+            "bottom": 0.278333
+          }
+        ],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "B7",
+          "choice_confidence": 0.91,
+          "noul_full": 0.88,
+          "top5_cells": [
+            [
+              "B7",
+              0.91
+            ],
+            [
+              "A7",
+              0.02
+            ],
+            [
+              "C7",
+              0.02
+            ],
+            [
+              "B1",
+              0.01
+            ],
+            [
+              "A1",
+              0.0
+            ]
+          ],
+          "heatmap": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.02,
+              0.0
+            ],
+            [
+              0.01,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.91,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.02,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "B7",
+            "confidence": 0.91,
+            "probabilities": {
+              "A1": 0.0,
+              "A2": 0.0,
+              "A3": 0.0,
+              "A4": 0.0,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.02,
+              "A8": 0.0,
+              "B1": 0.01,
+              "B2": 0.0,
+              "B3": 0.0,
+              "B4": 0.0,
+              "B5": 0.0,
+              "B6": 0.0,
+              "B7": 0.91,
+              "B8": 0.0,
+              "C1": 0.0,
+              "C2": 0.0,
+              "C3": 0.0,
+              "C4": 0.0,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.02,
+              "C8": 0.0,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.0,
+              "D4": 0.0,
+              "D5": 0.0,
+              "D6": 0.0,
+              "D7": 0.0,
+              "D8": 0.0,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.0,
+              "E8": 0.0,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.0,
+              "F4": 0.0,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.04
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.88,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.88
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.36,
+              "bottom": 0.51,
+              "left": 0.37,
+              "right": 0.52
+            },
+            "confidence": 0.86
+          }
+        }
+      },
+      {
+        "scene_id": "08_negative_control",
+        "scene_title": "Negative Control (Zero Logos)",
+        "difficulty": "trap",
+        "metrics": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "gt_count": 0,
+          "pred_count": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "mean_iou": 1.0,
+          "matched_ious": [],
+          "negative_pass": true
+        },
+        "ledger": {
+          "calls": 2,
+          "cache_hits": 1,
+          "live_calls": 1,
+          "input_tokens": 7825,
+          "output_tokens": 460,
+          "image_copies": 6,
+          "distinct_images": 6,
+          "api_latency_seconds": 0.3363,
+          "wall_seconds": 0.1491,
+          "estimated_cost_usd": 0.000329,
+          "recorded_dates": [
+            "2026-12-15"
+          ]
+        },
+        "detections": [],
+        "gt_boxes": [],
+        "trace": {
+          "grid_shape": [
+            6,
+            8
+          ],
+          "top_choice": "NONE",
+          "choice_confidence": 0.6,
+          "noul_full": 0.29,
+          "top5_cells": [
+            [
+              "C8",
+              0.08
+            ],
+            [
+              "D8",
+              0.06
+            ],
+            [
+              "C4",
+              0.04
+            ],
+            [
+              "D4",
+              0.03
+            ],
+            [
+              "A8",
+              0.02
+            ]
+          ],
+          "heatmap": [
+            [
+              0.01,
+              0.0,
+              0.01,
+              0.01,
+              0.0,
+              0.0,
+              0.01,
+              0.02
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.01,
+              0.0,
+              0.0,
+              0.01,
+              0.01
+            ],
+            [
+              0.0,
+              0.01,
+              0.0,
+              0.04,
+              0.0,
+              0.0,
+              0.02,
+              0.08
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.03,
+              0.0,
+              0.0,
+              0.01,
+              0.06
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.01,
+              0.01
+            ],
+            [
+              0.0,
+              0.0,
+              0.01,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "sample_answers": {
+          "cell": {
+            "choice": "NONE",
+            "confidence": 0.6,
+            "probabilities": {
+              "A1": 0.01,
+              "A2": 0.0,
+              "A3": 0.01,
+              "A4": 0.01,
+              "A5": 0.0,
+              "A6": 0.0,
+              "A7": 0.01,
+              "A8": 0.02,
+              "B1": 0.0,
+              "B2": 0.0,
+              "B3": 0.01,
+              "B4": 0.01,
+              "B5": 0.0,
+              "B6": 0.0,
+              "B7": 0.01,
+              "B8": 0.01,
+              "C1": 0.0,
+              "C2": 0.01,
+              "C3": 0.0,
+              "C4": 0.04,
+              "C5": 0.0,
+              "C6": 0.0,
+              "C7": 0.02,
+              "C8": 0.08,
+              "D1": 0.0,
+              "D2": 0.0,
+              "D3": 0.01,
+              "D4": 0.03,
+              "D5": 0.0,
+              "D6": 0.0,
+              "D7": 0.01,
+              "D8": 0.06,
+              "E1": 0.0,
+              "E2": 0.0,
+              "E3": 0.0,
+              "E4": 0.0,
+              "E5": 0.0,
+              "E6": 0.0,
+              "E7": 0.01,
+              "E8": 0.01,
+              "F1": 0.0,
+              "F2": 0.0,
+              "F3": 0.01,
+              "F4": 0.0,
+              "F5": 0.0,
+              "F6": 0.0,
+              "F7": 0.0,
+              "F8": 0.0,
+              "NONE": 0.61
+            },
+            "type": "choice"
+          },
+          "present": {
+            "noul": 0.29,
+            "type": "noul"
+          },
+          "zoom_present": {
+            "type": "noul",
+            "noul": 0.07
+          },
+          "zoom_bounds": {
+            "type": "box",
+            "box": {
+              "top": 0.04,
+              "bottom": 0.54,
+              "left": 0.48,
+              "right": 0.68
+            },
+            "confidence": 0.18
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- Source for assets/banner.png. Render at 1280x420, device scale factor 2 (TypeSafe / Jev Cookbook theme). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jev Grid Choice banner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=VT323&display=block" rel="stylesheet">
+<style>
+  :root { --pink: #f386a1; --ink: #1e1e1e; --paper: #fefefe; --panel: #dedede; --magenta: #e551ba; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 420px; overflow: hidden; background: var(--pink); }
+  body { position: relative; font-family: "VT323", "JetBrains Mono", Consolas, monospace; color: var(--ink); }
+  .frame { position: absolute; inset: 30px 34px; border: 1px solid var(--ink); overflow: hidden; }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(var(--ink) 0.7px, transparent 1px); background-size: 6px 6px; opacity: .42; }
+  .blob { position: absolute; border-radius: 50%; background-image: radial-gradient(var(--ink) 1.25px, transparent 1.5px); background-size: 4px 4px;
+          -webkit-mask-image: radial-gradient(circle, #000 0%, #000 22%, rgba(0,0,0,.55) 45%, transparent 68%);
+          mask-image: radial-gradient(circle, #000 0%, #000 22%, rgba(0,0,0,.55) 45%, transparent 68%); }
+  .tag { position: absolute; left: 0; top: 0; background: var(--ink); color: var(--pink); font-size: 20px; line-height: 22px; padding: 0 8px; letter-spacing: .6px; }
+  .mark { position: absolute; width: 9px; height: 9px; border: 0 solid var(--ink); }
+  .mark.tl { left: 12px; top: 10px; border-left-width: 1px; border-top-width: 1px; }
+  .mark.tr { right: 12px; top: 10px; border-right-width: 1px; border-top-width: 1px; }
+  .mark.bl { left: 12px; bottom: 10px; border-left-width: 1px; border-bottom-width: 1px; }
+  .mark.br { right: 12px; bottom: 10px; border-right-width: 1px; border-bottom-width: 1px; }
+  h1 { position: absolute; left: 78px; top: 82px; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: 82px; line-height: 1; letter-spacing: -4px; color: var(--ink); }
+  .sub { position: absolute; left: 82px; top: 184px; font-size: 27px; line-height: 30px; }
+  .sub span { background: var(--ink); color: var(--paper); padding: 1px 9px; }
+  .chips { position: absolute; left: 82px; top: 230px; display: flex; gap: 7px; font-size: 22px; line-height: 24px; }
+  .chips b { font-weight: 400; background: var(--panel); padding: 1px 8px; border: 1px solid var(--ink); }
+  .win { position: absolute; background: var(--panel); border: 1px solid var(--ink); box-shadow: inset 0 0 0 2px var(--paper), 3px 3px 0 rgba(30,30,30,.92); }
+  .bar { background: var(--ink); color: var(--paper); font-size: 18px; line-height: 21px; padding: 0 7px; display: flex; justify-content: space-between; }
+  .body { padding: 8px 10px 9px; font-size: 21px; line-height: 22px; }
+  .big { display: inline-block; background: var(--ink); color: var(--paper); font-size: 36px; line-height: 32px; padding: 1px 6px; margin-bottom: 4px; }
+  .row { display: flex; align-items: center; gap: 8px; }
+  .row i { font-style: normal; margin-left: auto; }
+  .row.hot { background: var(--ink); color: var(--paper); margin: 0 -4px; padding: 0 4px; }
+  .row.hot i { color: var(--pink); }
+  .grid { display: grid; grid-template-columns: repeat(8, 17px); grid-template-rows: repeat(6, 15px); gap: 2px; margin-top: 6px; }
+  .cell { background: var(--paper); border: 1px solid var(--ink); }
+  .cell.mid { background: #f9c6d3; }
+  .cell.warm { background: var(--pink); }
+  .cell.peak { background: var(--magenta); }
+  .meter { height: 15px; border: 1px solid var(--ink); background: var(--paper); margin-top: 6px; position: relative; }
+  .meter u { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink); }
+  .scene { position: relative; width: 108px; height: 76px; flex-shrink: 0; border: 1px solid var(--ink); background: var(--paper); display: flex; align-items: center; justify-content: center; }
+  .pinksq { width: 54px; height: 54px; background: var(--pink); border: 1px solid var(--ink); display: flex; align-items: center; justify-content: center; }
+  .bbox { position: absolute; left: 21px; top: 5px; width: 66px; height: 66px; border: 3px solid var(--magenta); }
+</style>
+</head>
+<body>
+  <div class="mark tl"></div><div class="mark tr"></div><div class="mark bl"></div><div class="mark br"></div>
+  <div class="frame">
+    <div class="dots"></div>
+    <div class="blob" style="width:520px;height:520px;left:-170px;top:190px;"></div>
+    <div class="blob" style="width:560px;height:560px;right:-150px;top:-40px;"></div>
+    <div class="blob" style="width:300px;height:300px;left:470px;top:-190px;opacity:.8;"></div>
+    <div class="tag">JEV.GRID-CHOICE</div>
+  </div>
+  <h1>Jev Grid Choice</h1>
+  <div class="sub"><span>Draw a chessboard. Ask one 49-way Choice. Snap the Box.</span></div>
+  <div class="chips"><b>+choice 49-way</b><b>+noul gate</b><b>+box zoom</b><b>+0.45s</b><b>+0.04c/img</b></div>
+
+  <div class="win" style="left:82px;top:276px;width:368px;">
+    <div class="bar"><span>BENCHMARK CHAMPION (#1 OF 10)</span><span>_ x</span></div>
+    <div class="body" style="padding:6px 10px;">
+      <div class="row hot"><span>Overall Score (jev-1.14.0)</span><i>83.54</i></div>
+      <div class="row"><span>Macro F1 0.917</span><i>Hard F1 0.889</i></div>
+      <div class="row"><span>2.4 calls/scene</span><i>$0.0004/img</i></div>
+    </div>
+  </div>
+
+  <div class="win" style="left:476px;top:270px;width:338px;">
+    <div class="bar"><span>BOX LOCK</span><span>_ x</span></div>
+    <div class="body" style="display:flex;gap:12px;align-items:center;padding:6px 10px;">
+      <div>
+        <span class="big">BOX</span>
+        <div>IoU 0.85 rot90</div>
+        <div>IoU 0.71 Waldo</div>
+      </div>
+      <div class="scene">
+        <div class="pinksq">
+          <svg width="28" height="40" viewBox="0 0 99 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M76.4576 17.5651V42.3984L98.8152 56.9225L98.8213 111.911L49.4046 144L22.3637 126.441V100.92L0 86.3963V32.0953L2.12872 30.7086L49.4106 0L76.4576 17.5651ZM35.6044 123.899L49.3985 132.858L85.5624 109.362L71.7744 100.41L35.6044 123.899ZM54.0756 61.9949V86.4024L31.7058 100.927V115.292L67.1155 92.296V53.5286L54.0756 61.9949ZM76.4576 92.3082L89.4732 100.762V61.9888L76.4576 53.5347V92.3082ZM13.2467 83.8601L27.0347 92.8191L40.8289 83.8601L27.0408 74.9072L13.2467 83.8601ZM9.34204 37.1617V75.26L22.3637 66.7998V42.3923L44.7396 27.8561V14.1652L9.34204 37.1617ZM31.7058 66.7937L44.7335 75.2539V61.9888L31.7058 53.5286V66.7937ZM35.6044 44.9225L49.4106 53.8875L63.2048 44.9285L49.4046 35.9635L35.6044 44.9225ZM54.0817 27.8561L67.1155 36.3223V22.6376L54.0817 14.1652V27.8561Z" fill="#1E1E1E"/>
+          </svg>
+        </div>
+        <div class="bbox"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="win" style="left:754px;top:54px;width:248px;">
+    <div class="bar"><span>CHESSBOARD.EXE</span><span>_ x</span></div>
+    <div class="body">
+      <div class="row"><span class="big" style="margin-bottom:0;">A1..F8</span><i>D6: 0.83</i></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+
+  <div class="win" style="left:970px;top:248px;width:236px;">
+    <div class="bar"><span>NOUL GATE</span><span>_ x</span></div>
+    <div class="body">
+      <span class="big">NOUL</span>
+      <div class="row"><span>Neg control FP</span><i>0 / 0</i></div>
+      <div class="meter"><u style="width:100%;"></u></div>
+    </div>
+  </div>
+
+  <script>
+    const g = document.getElementById("grid");
+    for (let r = 0; r < 6; r++) {
+      for (let c = 0; c < 8; c++) {
+        const d = document.createElement("div");
+        let cls = "cell";
+        if (r === 3 && c === 5) cls += " peak";
+        else if (r === 3 && c === 4) cls += " warm";
+        else if (r === 4 && c === 5) cls += " mid";
+        d.className = cls;
+        g.appendChild(d);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+{
+  "scenes": [
+    {
+      "scene_id": "01_clean_dashboard",
+      "title": "Clean Dashboard (Baseline)",
+      "difficulty": "easy",
+      "challenge": "Medium pink TypeSafe logo on a clean 1200x900 SaaS dashboard.",
+      "image_path": "scenes/01_clean_dashboard.png",
+      "width": 1200,
+      "height": 900,
+      "gt_boxes": [
+        {
+          "left": 0.679167,
+          "top": 0.238889,
+          "right": 0.789167,
+          "bottom": 0.385556
+        }
+      ]
+    },
+    {
+      "scene_id": "02_tiny_waldo_collage",
+      "title": "Tiny Waldo Collage (2800x2000)",
+      "difficulty": "hard",
+      "challenge": "Tiny 74x74 logo (2.6% width) hidden inside a 140-widget high-res collage.",
+      "image_path": "scenes/02_tiny_waldo_collage.png",
+      "width": 2800,
+      "height": 2000,
+      "gt_boxes": [
+        {
+          "left": 0.836429,
+          "top": 0.806,
+          "right": 0.862857,
+          "bottom": 0.843
+        }
+      ]
+    },
+    {
+      "scene_id": "03_quadrant_straddle",
+      "title": "Center Quadrant Straddle",
+      "difficulty": "hard",
+      "challenge": "Small 86x86 logo placed squarely across the exact (0.5, 0.5) center boundary.",
+      "image_path": "scenes/03_quadrant_straddle.png",
+      "width": 2400,
+      "height": 1800,
+      "gt_boxes": [
+        {
+          "left": 0.482083,
+          "top": 0.476111,
+          "right": 0.517917,
+          "bottom": 0.523889
+        }
+      ]
+    },
+    {
+      "scene_id": "04_dark_rotated_monochrome",
+      "title": "Dark-Mode Rotated Monochrome",
+      "difficulty": "hard",
+      "challenge": "White monochrome TypeSafe mark (no pink box) rotated 90 deg on dark blueprint.",
+      "image_path": "scenes/04_dark_rotated_monochrome.png",
+      "width": 1600,
+      "height": 1200,
+      "gt_boxes": [
+        {
+          "left": 0.19625,
+          "top": 0.703333,
+          "right": 0.26125,
+          "bottom": 0.765
+        }
+      ]
+    },
+    {
+      "scene_id": "05_geometric_distractors",
+      "title": "Geometric Distractors Audit",
+      "difficulty": "hard",
+      "challenge": "19 deceptive cube/hexagon tiles (many on brand-pink!) vs 1 authentic TypeSafe logo.",
+      "image_path": "scenes/05_geometric_distractors.png",
+      "width": 1800,
+      "height": 1200,
+      "gt_boxes": [
+        {
+          "left": 0.617778,
+          "top": 0.541667,
+          "right": 0.68,
+          "bottom": 0.635
+        }
+      ]
+    },
+    {
+      "scene_id": "06_multi_instance_wall",
+      "title": "Multi-Instance Sponsor Wall (3 Logos)",
+      "difficulty": "hard",
+      "challenge": "3 distinct TypeSafe logos (large pink, medium dark mark, small pink) on 30-card wall.",
+      "image_path": "scenes/06_multi_instance_wall.png",
+      "width": 2200,
+      "height": 1500,
+      "gt_boxes": [
+        {
+          "left": 0.229091,
+          "top": 0.114667,
+          "right": 0.284545,
+          "bottom": 0.196
+        },
+        {
+          "left": 0.718636,
+          "top": 0.476667,
+          "right": 0.749545,
+          "bottom": 0.540667
+        },
+        {
+          "left": 0.398182,
+          "top": 0.836,
+          "right": 0.433636,
+          "bottom": 0.888
+        }
+      ]
+    },
+    {
+      "scene_id": "07_faded_occluded_scan",
+      "title": "Faded & Partially Occluded Scan",
+      "difficulty": "hard",
+      "challenge": "Noisy, low-contrast scan with faded TypeSafe logo partially occluded by sticky note.",
+      "image_path": "scenes/07_faded_occluded_scan.png",
+      "width": 1600,
+      "height": 1200,
+      "gt_boxes": [
+        {
+          "left": 0.74375,
+          "top": 0.175,
+          "right": 0.82125,
+          "bottom": 0.278333
+        }
+      ]
+    },
+    {
+      "scene_id": "08_negative_control",
+      "title": "Negative Control (Zero Logos)",
+      "difficulty": "trap",
+      "challenge": "Busy pink & isometric-cube decoy canvas containing ZERO TypeSafe logos.",
+      "image_path": "scenes/08_negative_control.png",
+      "width": 1800,
+      "height": 1200,
+      "gt_boxes": []
+    }
+  ]
+}
