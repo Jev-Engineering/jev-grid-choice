@@ -1,0 +1,156 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Map visual targets with a chessboard Set-of-Mark Jev Choice grid and calibrated Box snapping.",
+   "icon_sha256": "d648d4f349ecb5116dbee194fa2974df1a704018396217e4c626252f864e790f",
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "override_sha256": "b721404e254ceec7323250f86720ed180db75b54faacb0d6c4ab19f33d6977b1",
+   "owner": "Jev-Engineering",
+   "repo": "jev-grid-choice",
+   "topics": [
+    "cli",
+    "computer-vision",
+    "jev",
+    "jupyter-notebook",
+    "python",
+    "typed-decisions",
+    "typesafe-ai"
+   ],
+   "type": "cli",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "022d5b2ef0c73c066786fbd48a8cfdd0ce235b604a8c6c0a70e976b53c0d7fe5"
+   },
+   "assets/banner.png": {
+    "sha256": "455bf50ac4dcfaae28988ec366e0c91ba9909f19a1ac22407e35cf4b0f03569e"
+   },
+   "docs/images/banner.png": {
+    "sha256": "29b1796b94d53a27e788c1951d987493f984af1a4dc2a1e045f616226c15442a"
+   },
+   "docs/images/card.svg": {
+    "sha256": "44c2658c5707bc130545ae303a4511fa8d27a9d591b83e9481bef95c0b5b8f1d"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "3571ae77f047bfd449ef808bc99bafccb7f64fe63b5c17b0f163dd5d4473ec9d",
+ "inputs": {
+  "description": "Map visual targets with a chessboard Set-of-Mark Jev Choice grid and calibrated Box snapping.",
+  "icon_sha256": "d648d4f349ecb5116dbee194fa2974df1a704018396217e4c626252f864e790f",
+  "language": "Jupyter Notebook",
+  "license": "MIT",
+  "override_sha256": "b721404e254ceec7323250f86720ed180db75b54faacb0d6c4ab19f33d6977b1",
+  "owner": "Jev-Engineering",
+  "repo": "jev-grid-choice",
+  "topics": [
+   "cli",
+   "computer-vision",
+   "jev",
+   "jupyter-notebook",
+   "python",
+   "typed-decisions",
+   "typesafe-ai"
+  ],
+  "type": "cli",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 106659,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      64.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Jev"
+    },
+    {
+     "box": [
+      596.1,
+      243.0,
+      146.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Python 3.10+"
+    },
+    {
+     "box": [
+      754.3,
+      243.0,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "readme",
+     "text": "Offline"
+    },
+    {
+     "box": [
+      857.8,
+      243.0,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "3571ae77f047bfd449ef808bc99bafccb7f64fe63b5c17b0f163dd5d4473ec9d",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1497280819,
+   "scale": 2,
+   "sha256": "29b1796b94d53a27e788c1951d987493f984af1a4dc2a1e045f616226c15442a"
+  },
+  "card.svg": {
+   "bytes": 25728,
+   "fingerprint": "3571ae77f047bfd449ef808bc99bafccb7f64fe63b5c17b0f163dd5d4473ec9d",
+   "repository_id": 1497280819,
+   "sha256": "44c2658c5707bc130545ae303a4511fa8d27a9d591b83e9481bef95c0b5b8f1d"
+  }
+ },
+ "provenance": {
+  "fingerprint": "3571ae77f047bfd449ef808bc99bafccb7f64fe63b5c17b0f163dd5d4473ec9d",
+  "first_run_at": "2026-12-15T11:09:37Z",
+  "last_changed_at": "2026-12-15T11:10:42Z",
+  "last_run_at": "2026-12-15T11:10:42Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 2,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jev-grid-choice",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

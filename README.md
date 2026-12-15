@@ -1,3 +1,13 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jev-grid-choice by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Contributing](https://github.com/Jev-Engineering/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Jev-Engineering/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
 <p align="center">
   <img src="assets/banner.png" alt="TypeSafe AI retro-desktop halftone banner: Jev Grid Choice — Draw a chessboard. Ask one 49-way Choice. Snap the Box. Overall 83.54 (#1 of 10), Macro F1 0.917, 2.4 calls/scene, $0.0004/image" width="100%">
 </p>
@@ -15,7 +25,7 @@
 ![Latency: 0.45s / scene](https://img.shields.io/badge/Latency-0.45s%20%2F%20scene-E551BA?style=flat-square&labelColor=1E1E1E)
 ![Cost: $0.0004 / image](https://img.shields.io/badge/Cost-%240.0004%20%2F%20image-F386A1?style=flat-square&labelColor=1E1E1E)
 ![Neg Control: 0 / 0 FP](https://img.shields.io/badge/Neg%20Control-0%20%2F%200%20FP-E551BA?style=flat-square&labelColor=1E1E1E)
-[![License: MIT](https://img.shields.io/badge/License-MIT-DEDEDE?style=flat-square&labelColor=1E1E1E)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square&labelColor=1E1E1E)](LICENSE)
 
 [How It Works](#how-it-works) · [Live Results](#exact-8-scene-live-jev-1140-results) · [Usage](#usage) · [Demo Video & Notebook](#demo-video--notebook) · [Quick Start](#quick-start)
 
@@ -107,3 +117,21 @@ uv pip install -e ".[dev]"
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
